@@ -1,0 +1,487 @@
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #050705;
+    color: white;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 80px;
+    background: #030403;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 4%;
+
+    position: relative;
+    z-index: 10;
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.logo i {
+    color: #65e600;
+    font-size: 30px;
+}
+
+
+/* MENU */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    padding: 30px 0;
+
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #65e600;
+}
+
+nav a.active {
+    border-bottom: 2px solid #65e600;
+}
+
+
+/* ICONOS */
+
+.nav-icons {
+    display: flex;
+    gap: 25px;
+    font-size: 20px;
+}
+
+.nav-icons i {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-icons i:hover {
+    color: #65e600;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 710px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 5%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.95) 0%,
+            rgba(0,0,0,0.75) 40%,
+            rgba(0,0,0,0.15) 100%
+        ),
+        url("futbol.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* CONTENIDO */
+
+.hero-content {
+    max-width: 600px;
+    position: relative;
+    z-index: 2;
+}
+
+.small-title {
+    color: #65e600;
+
+    font-size: 25px;
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: clamp(60px, 7vw, 105px);
+
+    line-height: 0.92;
+
+    font-weight: 900;
+
+    margin-bottom: 30px;
+}
+
+h1 span {
+    color: #65e600;
+}
+
+.description {
+    max-width: 500px;
+
+    color: #ddd;
+
+    font-size: 17px;
+    line-height: 1.6;
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   BOTONES
+========================= */
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 18px 25px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    transition: 0.3s;
+}
+
+.btn-green {
+    background: #65e600;
+    color: #050505;
+
+    border-radius: 5px;
+}
+
+.btn-green:hover {
+    background: #83ff25;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    color: white;
+
+    border: 1px solid #aaa;
+
+    border-radius: 5px;
+}
+
+.btn-outline:hover {
+    border-color: #65e600;
+    color: #65e600;
+}
+
+
+/* =========================
+   TARJETAS
+========================= */
+
+.features {
+    position: relative;
+
+    margin-top: -5px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    padding: 0 5%;
+}
+
+.feature-card {
+    min-height: 170px;
+
+    padding: 28px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(25,30,25,0.95),
+            rgba(8,12,8,0.95)
+        );
+
+    border: 1px solid #263026;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    border-color: #65e600;
+    transform: translateY(-7px);
+}
+
+.feature-card > i {
+    color: #65e600;
+    font-size: 27px;
+
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #aaa;
+
+    font-size: 14px;
+    line-height: 1.5;
+
+    margin-bottom: 15px;
+}
+
+.feature-card a {
+    color: #65e600;
+
+    font-size: 24px;
+
+    text-decoration: none;
+}
+
+
+/* =========================
+   PARTIDOS
+========================= */
+
+.matches {
+    min-height: 130px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 35px;
+
+    padding: 25px 5%;
+
+    margin-top: 20px;
+
+    background: #080a08;
+
+    border-top: 1px solid #1d221d;
+}
+
+.matches-title {
+    min-width: 190px;
+}
+
+.matches-title h3 {
+    color: #65e600;
+
+    font-size: 15px;
+
+    margin-bottom: 10px;
+}
+
+.matches-title span {
+    color: #aaa;
+
+    font-size: 12px;
+}
+
+.matches-title span i {
+    color: #65e600;
+    font-size: 8px;
+}
+
+
+/* PARTIDO */
+
+.match {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    min-width: 270px;
+
+    padding-right: 30px;
+
+    border-right: 1px solid #333;
+}
+
+.team {
+    font-size: 12px;
+
+    max-width: 85px;
+
+    text-align: center;
+}
+
+.vs {
+    color: #777;
+    font-size: 11px;
+}
+
+.time {
+    color: #aaa;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+
+    margin-left: auto;
+}
+
+.time b {
+    color: white;
+    font-size: 13px;
+}
+
+
+/* TODOS LOS PARTIDOS */
+
+.all-matches {
+    color: white;
+
+    border: 1px solid #777;
+
+    padding: 15px 20px;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    white-space: nowrap;
+
+    transition: 0.3s;
+}
+
+.all-matches:hover {
+    border-color: #65e600;
+    color: #65e600;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+
+    nav {
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .matches {
+        overflow-x: auto;
+    }
+}
+
+
+@media (max-width: 750px) {
+
+    .navbar {
+        height: auto;
+
+        padding: 20px;
+
+        flex-wrap: wrap;
+
+        gap: 20px;
+    }
+
+    nav {
+        order: 3;
+
+        width: 100%;
+
+        overflow-x: auto;
+
+        justify-content: flex-start;
+    }
+
+    nav a {
+        padding: 10px 0;
+        white-space: nowrap;
+    }
+
+    .hero {
+        min-height: 650px;
+
+        padding: 50px 25px;
+
+        background-position: 65% center;
+    }
+
+    h1 {
+        font-size: 58px;
+    }
+
+    .small-title {
+        font-size: 20px;
+    }
+
+    .buttons {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+
+        padding: 25px;
+    }
+
+    .matches {
+        padding: 25px;
+    }
+}
